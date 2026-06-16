@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on building real-world web applications using PHP and Laravel<br><br>👯 I’m looking to collaborate on web development projects and open-source contributions<br><br>🤝 I’m looking for help with advanced backend development and performance optimization<br><br>🌱 I’m currently learning Laravel, JavaScript, and modern web development practices<br><br>💬 Ask me about PHP, HTML, CSS, JavaScript, MySQL, and backend development<br><br>⚡ Fun fact: I enjoy turning ideas into functional web applications and continuously improving my coding skills<br>
+🔭 I’m currently working on building real-world web applications using PHP and Laravel<br><br>👯 I’m looking to collaborate on web development projects and open-source contributions<br><br>🤝 I’m looking for help with advanced backend development and performance optimization<br><br>🌱 I’m currently learning Laravel, JavaScript, and modern web development practices<br><br>💬 Ask me about HTML, CSS, JavaScript, MySQL, PHP, Laravel and backend development<br><br>⚡ Fun fact: I enjoy turning ideas into functional web applications and continuously improving my coding skills<br>
 
 
 # 💻 Tech Stack:
